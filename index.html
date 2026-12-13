@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portafolio Christofer Rivas</title>
+<meta name="claude:search" content="Portafolio personal bilingüe, en español e inglés, de un analista de datos y operaciones de negocio. Página clara con grilla de fondo, titular grande, ilustración animada de un flujo de automatización que alimenta un tablero, herramientas, lista desplegable de proyectos con vista animada, línea de tiempo de experiencia, formación y contacto con descarga de CV. Parecido a una landing page de estudio tecnológico.">
+<meta name="description" content="Christofer Rivas: ingeniero industrial y analista de operaciones de negocio. Power BI, SQL, Python y automatización con IA en n8n.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#sobre-mi">Saltar al contenido</a>
+<header>
+<nav>
+<a class="logo" href="#inicio">christofer<b>.</b>rivas</a>
+<ul>
+<li><a href="#sobre-mi" data-t="nav.0">Sobre mí</a></li>
+<li><a href="#proyectos" data-t="nav.1">Proyectos</a></li>
+<li><a href="#experiencia" data-t="nav.2">Experiencia</a></li>
+<li><a href="#formacion" data-t="nav.3">Formación</a></li>
+</ul>
+<button class="lang" id="lang" type="button" aria-label="Switch to English">EN</button>
+<a class="cta" href="#contacto" data-t="contact">Contacto</a>
+</nav>
+</header>
+
+<main id="inicio">
+<section class="hero">
+<div class="float l" aria-hidden="true"><span>SQL</span><span>Power BI</span><span>Python</span></div>
+<div class="float r" aria-hidden="true"><span>n8n</span><span>PostgreSQL</span><span>Excel</span></div>
+<div class="wrap">
+<div class="intro">
+<h1 data-t="heroTitle">Convierto datos operativos en decisiones y procesos que se mueven solos.</h1>
+<p class="lead" data-t="heroLead">Ingeniero industrial y analista de operaciones de negocio.</p>
+<div class="btns">
+<a class="btn main" href="#proyectos"><span data-t="heroBtn1">Ver proyectos</span> <span class="ar">→</span></a>
+<a class="btn" id="cvHero" href="assets/cv/CV_Christofer_Rivas_ES.pdf" data-t="heroBtn2">Descargar CV</a>
+</div>
+<p class="mono note" data-t="heroNote">✓ Disponible para trabajo remoto y por contrato</p>
+</div>
+<svg class="scene" id="scene" viewBox="0 0 520 400" role="img">
+<path class="wire" d="M92 92 C150 92 150 162 210 162"/>
+<path class="wire" d="M290 162 C340 162 340 92 390 92"/>
+<path class="wire" d="M435 120 C435 170 390 200 350 220"/>
+<circle class="pulse" r="5"><animateMotion dur="2.6s" repeatCount="indefinite" path="M92 92 C150 92 150 162 210 162 L290 162 C340 162 340 92 390 92"/></circle>
+<g class="n" style="--d:0s"><rect class="node" x="16" y="64" width="80" height="56" rx="10"/><text x="56" y="97" id="sn0">ofertas</text></g>
+<g class="n" style="--d:.3s"><rect class="node" x="210" y="134" width="80" height="56" rx="10"/><text x="250" y="167" id="sn1">IA</text></g>
+<g class="n" style="--d:.6s"><rect class="node" x="390" y="64" width="92" height="56" rx="10"/><text x="436" y="97" id="sn2">Postgres</text></g>
+<g class="n" style="--d:.9s">
+<rect class="node" x="60" y="220" width="400" height="160" rx="12"/>
+<line class="sep" x1="60" y1="250" x2="460" y2="250"/>
+<circle class="dot" cx="80" cy="235" r="4"/><circle class="dot" cx="94" cy="235" r="4"/><circle class="dot" cx="108" cy="235" r="4"/>
+<text x="124" y="240" text-anchor="start" id="sn3">tablero</text>
+<rect class="bar" x="90" y="290" width="26" height="70" rx="3"/>
+<rect class="bar y" x="126" y="270" width="26" height="90" rx="3" style="animation-delay:.2s"/>
+<rect class="bar" x="162" y="310" width="26" height="50" rx="3" style="animation-delay:.4s"/>
+<rect class="bar" x="198" y="280" width="26" height="80" rx="3" style="animation-delay:.6s"/>
+<path class="line" d="M260 345 L300 320 L340 330 L380 290 L430 275"/>
+<circle class="end" cx="430" cy="275" r="5"/>
+</g>
+</svg>
+</div>
+</section>
+
+<section id="sobre-mi">
+<div class="wrap sec about">
+<div class="reveal">
+<h2 data-t="aboutTitle">Sobre mí</h2>
+<p class="mono meta" data-t="aboutMeta"></p>
+<div class="photo" id="photo"><span data-t="photoSlot">Aquí va tu foto</span></div>
+</div>
+<div class="reveal">
+<div id="aboutText"></div>
+<div class="stats" id="stats"></div>
+</div>
+</div>
+</section>
+
+<section id="herramientas">
+<div class="wrap sec">
+<div class="head reveal"><h2 data-t="skillsTitle">Herramientas</h2></div>
+<div class="skills reveal" id="skills"></div>
+</div>
+</section>
+
+<section id="proyectos">
+<div class="wrap sec">
+<div class="head reveal"><h2 data-t="projTitle">Proyectos</h2><a class="btn" href="https://github.com/christofer22"><span data-t="projGit">Ver GitHub</span> <span class="ar">→</span></a></div>
+<div class="proj reveal">
+<div class="list" id="list"></div>
+<div class="stage" id="stage" aria-live="polite"></div>
+</div>
+</div>
+</section>
+
+<section id="experiencia">
+<div class="wrap sec">
+<div class="head reveal"><h2 data-t="expTitle">Experiencia</h2></div>
+<div class="tl" id="tl"></div>
+</div>
+</section>
+
+<section id="formacion">
+<div class="wrap sec">
+<div class="head reveal"><h2 data-t="eduTitle">Formación</h2></div>
+<div class="edu reveal" id="edu"></div>
+<p class="mono certs reveal" data-t="certs"></p>
+</div>
+</section>
+
+<section id="contacto">
+<div class="wrap sec contact">
+<div class="reveal">
+<h2 data-t="ctaTitle">¿Conversamos?</h2>
+<p data-t="ctaText"></p>
+<div class="btns">
+<a class="btn main" href="mailto:christoferrivas9@gmail.com">christoferrivas9@gmail.com</a>
+<a class="btn" href="https://www.linkedin.com/in/christofer-rivas/">LinkedIn</a>
+<a class="btn" href="https://github.com/christofer22">GitHub</a>
+</div>
+<div class="btns cvs">
+<a class="btn" href="assets/cv/CV_Christofer_Rivas_ES.pdf" download data-t="cvEs">CV en español</a>
+<a class="btn" href="assets/cv/CV_Christofer_Rivas_EN.pdf" download data-t="cvEn">CV en inglés</a>
+</div>
+</div>
+<form class="form reveal" id="form" novalidate>
+<h3 data-t="formTitle">Escríbeme</h3>
+<p class="flead" data-t="formLead"></p>
+<label for="fName" data-t="fName">Nombre</label>
+<input id="fName" name="name" type="text" autocomplete="name" required maxlength="100">
+<label for="fEmail" data-t="fEmail">Correo</label>
+<input id="fEmail" name="email" type="email" autocomplete="email" required maxlength="150">
+<label for="fType" data-t="fType">Motivo</label>
+<select id="fType" name="motivo"></select>
+<label for="fMsg" data-t="fMsg">Mensaje</label>
+<textarea id="fMsg" name="message" rows="5" required maxlength="3000"></textarea>
+<input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn main" type="submit" id="fSend"><span data-t="fSend">Enviar mensaje</span> <span class="ar">→</span></button>
+<p class="fstatus" id="fStatus" role="status" aria-live="polite"></p>
+</form>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap"><span class="mono">© 2026 Christofer Rivas</span><a class="mono" href="#inicio" data-t="top">Volver arriba ↑</a></div></footer>
+
+<script src="js/content.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
