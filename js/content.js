@@ -4,7 +4,7 @@
 window.PHOTO = "assets/img/foto.webp";
 
 // Clave de Web3Forms para el formulario de contacto (ver README). Vacía = formulario apagado.
-window.FORM_KEY = "";
+window.FORM_KEY = "c16cb09d-d844-44ba-afb7-0bbdd14244d0";
 
 window.LINKS = {
   email: "christoferrivas9@gmail.com",
