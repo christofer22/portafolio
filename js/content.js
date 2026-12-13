@@ -79,7 +79,7 @@ window.CONTENT = {
     ],
     expTitle: "Experiencia",
     jobs: [
-      { f: "ene. 2026 – ago. 2026", r: "Estudio de inglés y desarrollo profesional", w: "NZLC · Auckland, Nueva Zelanda", b: ["Terminé el estudio de inglés con certificado de nivel B2.", "Construí el flujo de análisis de ofertas de empleo con IA en n8n."] },
+      { f: "ene. 2026 – nov. 2026", r: "Estudio de inglés y experiencia laboral", w: "NZLC y varios empleadores · Nueva Zelanda", b: ["Terminé el estudio de inglés en NZLC, Auckland (ene.–ago. 2026), con certificado de nivel B2.", "Trabajé en mudanzas, un food truck, housekeeping y construcción, y por último en el campo (raleo).", "Construí el flujo de análisis de ofertas de empleo con IA en n8n."] },
       { f: "jun. 2024 – oct. 2025", r: "Analista de Datos de Operaciones", w: "Isapre Banmédica · Santiago", b: ["Diseñé y mantuve reportes diarios de monitoreo de derivaciones GES.", "Con el proveedor Recemed, la receta electrónica pasó a emitirse en línea: +10% de productividad.", "Monitoreé los KPI regulatorios GOP; los incumplimientos bajaron a casi cero."] },
       { f: "jul. 2023 – jun. 2024", r: "Analista de Operaciones de Negocio", w: "Isapre Banmédica · Rancagua", b: ["Construí un tablero de errores en reembolsos: bajaron de 31% a 7% en unos 11 meses.", "Benchmark de costos de 27 clínicas que apoyó una baja de cerca de 8% en gastos regionales."] },
       { f: "2022", r: "Experiencia anterior", w: "Universidad de Tarapacá · Proyecto Norte · Constructora GHG", b: ["Ayudante de cátedra de Ciencia de Datos Aplicada y Estrategia de Negocios.", "Evaluador de proyectos de faena y analista de inventario y procesos."] }
@@ -165,7 +165,7 @@ window.CONTENT = {
     ],
     expTitle: "Experience",
     jobs: [
-      { f: "Jan 2026 – Aug 2026", r: "English studies & professional development", w: "NZLC · Auckland, New Zealand", b: ["Completed English studies with a B2 certificate.", "Built an AI job-intelligence workflow in n8n."] },
+      { f: "Jan 2026 – Nov 2026", r: "English studies & work experience", w: "NZLC & various employers · New Zealand", b: ["Completed English studies at NZLC, Auckland (Jan–Aug 2026), with a B2 certificate.", "Worked in removals, a food truck, housekeeping and construction, and lastly on a farm (thinning).", "Built an AI job-intelligence workflow in n8n."] },
       { f: "Jun 2024 – Oct 2025", r: "Operations Data Analyst", w: "Banmédica · Santiago, Chile", b: ["Designed and maintained daily monitoring reports for GES referrals.", "Worked with Recemed to move e-prescriptions online: +10% team productivity.", "Monitored GOP regulatory KPIs; non-compliance fell to near zero."] },
       { f: "Jul 2023 – Jun 2024", r: "Business Operations Analyst", w: "Banmédica · Rancagua, Chile", b: ["Built a reimbursement-error dashboard: errors fell from 31% to 7% in about 11 months.", "Cost benchmark of 27 clinics that supported a reduction of about 8% in regional spend."] },
       { f: "2022", r: "Earlier experience", w: "Universidad de Tarapacá · Proyecto Norte · Constructora GHG", b: ["Teaching assistant in Applied Data Science & Business Strategy.", "Site project evaluator and inventory & process analyst."] }
