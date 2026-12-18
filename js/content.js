@@ -18,7 +18,7 @@ window.CONTENT = {
     nav: ["Sobre mí", "Proyectos", "Experiencia", "Formación"],
     contact: "Contacto",
     heroTitle: "Convierto datos operativos en decisiones y procesos que se mueven solos.",
-    heroLead: "Ingeniero industrial y analista de operaciones de negocio. Monitoreo KPI, armo tableros en Power BI y construyo automatizaciones con IA en n8n.",
+    heroLead: "Ingeniero civil industrial y analista de operaciones de negocio. Monitoreo KPI, armo tableros en Power BI y construyo automatizaciones con IA en n8n.",
     heroBtn1: "Ver proyectos",
     heroBtn2: "Descargar CV",
     heroNote: "✓ Disponible para trabajo remoto y por contrato",
@@ -86,7 +86,7 @@ window.CONTENT = {
     ],
     eduTitle: "Formación",
     edu: [
-      ["Ingeniería Industrial", "Universidad de Tarapacá · 2017–2023"],
+      ["Ingeniería Civil Industrial", "Universidad de Tarapacá · 2017–2023"],
       ["Diplomado en Estadística", "Pontificia Universidad Católica de Chile · 2024"],
       ["Diplomado en Business Intelligence y Cloud Computing", "Pontificia Universidad Católica de Chile · 2023–2024"],
       ["Diplomado en Finanzas Corporativas (Gestión de Riesgos)", "Universidad Adolfo Ibáñez · 2024"]
@@ -104,7 +104,7 @@ window.CONTENT = {
     nav: ["About", "Projects", "Experience", "Education"],
     contact: "Contact",
     heroTitle: "I turn operational data into decisions and processes that run on their own.",
-    heroLead: "Industrial engineer and business operations analyst. I monitor KPIs, build Power BI dashboards and create AI automations in n8n.",
+    heroLead: "Industrial civil engineer and business operations analyst. I monitor KPIs, build Power BI dashboards and create AI automations in n8n.",
     heroBtn1: "See projects",
     heroBtn2: "Download CV",
     heroNote: "✓ Open to remote work and contracts",
@@ -172,7 +172,7 @@ window.CONTENT = {
     ],
     eduTitle: "Education",
     edu: [
-      ["Industrial Engineering", "Universidad de Tarapacá · 2017–2023"],
+      ["Industrial Civil Engineering", "Universidad de Tarapacá · 2017–2023"],
       ["Postgraduate Diploma in Statistics", "Pontificia Universidad Católica de Chile · 2024"],
       ["Postgraduate Diploma in Business Intelligence & Cloud Computing", "Pontificia Universidad Católica de Chile · 2023–2024"],
       ["Postgraduate Diploma in Corporate Finance (Risk Management)", "Universidad Adolfo Ibáñez · 2024"]
